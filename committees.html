@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Committees | University Club</title>
+    <link rel="stylesheet" href="committees.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">U</span>
+            University<span class="blue">Club</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="events.html">Events</a>
+            <a href="members.html">Members</a>
+            <a href="committees.html" class="active">Committees</a>
+            <a href="news.html">News</a>
+        </nav>
+
+        <a href="register.html" class="join-btn">Join Us ↗</a>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">WORKING TOGETHER</span>
+            <h1>Our <span>Committees</span></h1>
+
+            <p>
+                Discover the teams that bring ideas to life.
+                Every committee plays an important role in
+                building a successful university community.
+            </p>
+
+            <a href="#committees" class="hero-btn">
+                Explore Committees ↓
+            </a>
+        </div>
+
+        <div class="hero-circle circle-one"></div>
+        <div class="hero-circle circle-two"></div>
+    </section>
+
+    <!-- Committees -->
+    <main id="committees" class="main-section">
+
+        <div class="section-heading">
+            <span class="eyebrow">OUR ORGANIZATION</span>
+            <h2>Explore Our <span>Teams</span></h2>
+            <p>Different skills, one goal: making a difference.</p>
+        </div>
+
+        <!-- Search and Filter -->
+        <div class="toolbar">
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search committees..."
+                >
+            </div>
+
+            <select id="categoryFilter">
+                <option value="all">All Committees</option>
+                <option value="technical">Technical</option>
+                <option value="media">Media</option>
+                <option value="organizing">Organizing</option>
+                <option value="hr">Human Resources</option>
+            </select>
+
+        </div>
+
+        <!-- Cards -->
+        <div class="committees-grid" id="committeesGrid">
+
+            <article class="committee-card" data-category="technical">
+
+                <div class="card-top">
+                    <div class="committee-icon technical-icon">💻</div>
+                    <span class="category-label">Technology</span>
+                </div>
+
+                <h3>Technical Committee</h3>
+
+                <p class="committee-description">
+                    Responsible for developing websites,
+                    programming projects, and providing
+                    technical solutions for club activities.
+                </p>
+
+                <div class="tasks">
+                    <span>Website Development</span>
+                    <span>Programming</span>
+                    <span>Technical Support</span>
+                </div>
+
+                <div class="card-bottom">
+                    <span>👥 12 Members</span>
+                    <button class="details-btn"
+                        data-title="Technical Committee"
+                        data-description="The Technical Committee develops websites, programming projects, and digital solutions."
+                        data-tasks="Website Development,Programming,Technical Support">
+                        View Details ↗
+                    </button>
+                </div>
+
+            </article>
+
+            <article class="committee-card" data-category="media">
+
+                <div class="card-top">
+                    <div class="committee-icon media-icon">🎨</div>
+                    <span class="category-label">Creativity</span>
+                </div>
+
+                <h3>Media Committee</h3>
+
+                <p class="committee-description">
+                    Creates visual content, manages social media,
+                    and documents club events through photography
+                    and video.
+                </p>
+
+                <div class="tasks">
+                    <span>Graphic Design</span>
+                    <span>Photography</span>
+                    <span>Social Media</span>
+                </div>
+
+                <div class="card-bottom">
+                    <span>👥 10 Members</span>
+                    <button class="details-btn"
+                        data-title="Media Committee"
+                        data-description="The Media Committee creates designs, photographs events, and manages social media."
+                        data-tasks="Graphic Design,Photography,Social Media">
+                        View Details ↗
+                    </button>
+                </div>
+
+            </article>
+
+            <article class="committee-card" data-category="organizing">
+
+                <div class="card-top">
+                    <div class="committee-icon organizing-icon">📅</div>
+                    <span class="category-label">Management</span>
+                </div>
+
+                <h3>Organizing Committee</h3>
+
+                <p class="committee-description">
+                    Plans university events, coordinates activities,
+                    and ensures that every event runs smoothly.
+                </p>
+
+                <div class="tasks">
+                    <span>Event Planning</span>
+                    <span>Coordination</span>
+                    <span>Logistics</span>
+                </div>
+
+                <div class="card-bottom">
+                    <span>👥 9 Members</span>
+                    <button class="details-btn"
+                        data-title="Organizing Committee"
+                        data-description="The Organizing Committee plans events, coordinates teams, and manages event logistics."
+                        data-tasks="Event Planning,Coordination,Logistics">
+                        View Details ↗
+                    </button>
+                </div>
+
+            </article>
+
+            <article class="committee-card" data-category="hr">
+
+                <div class="card-top">
+                    <div class="committee-icon hr-icon">🤝</div>
+                    <span class="category-label">People</span>
+                </div>
+
+                <h3>Human Resources</h3>
+
+                <p class="committee-description">
+                    Welcomes new members, organizes team
+                    communication, and supports member development.
+                </p>
+
+                <div class="tasks">
+                    <span>Recruitment</span>
+                    <span>Team Building</span>
+                    <span>Member Support</span>
+                </div>
+
+                <div class="card-bottom">
+                    <span>👥 8 Members</span>
+                    <button class="details-btn"
+                        data-title="Human Resources"
+                        data-description="The HR Committee recruits members, supports teams, and organizes internal communication."
+                        data-tasks="Recruitment,Team Building,Member Support">
+                        View Details ↗
+                    </button>
+                </div>
+
+            </article>
+
+        </div>
+
+        <p id="emptyMessage" class="empty-message" hidden>
+            No committees found.
+        </p>
+
+    </main>
+
+    <!-- Details Modal -->
+    <div class="modal" id="detailsModal">
+        <div class="modal-content">
+
+            <button class="close-btn" id="closeModal">×</button>
+
+            <span class="eyebrow">COMMITTEE DETAILS</span>
+
+            <h2 id="modalTitle">Committee Name</h2>
+
+            <p id="modalDescription"></p>
+
+            <h4>Main Responsibilities</h4>
+
+            <ul id="modalTasks"></ul>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h3>University Club</h3>
+        <p>Building connections. Creating opportunities. Inspiring students.</p>
+        <span>© 2026 University Club. All Rights Reserved.</span>
+    </footer>
+
+    <script src="committees.js"></script>
+
+</body>
+</html>
