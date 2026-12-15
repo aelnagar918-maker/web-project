@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team | University Club</title>
+    <link rel="stylesheet" href="members.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">U</span>
+            <span>University<span class="logo-light">Club</span></span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="events.html">Events</a>
+            <a href="members.html" class="active">Members</a>
+            <a href="committees.html">Committees</a>
+            <a href="news.html">News</a>
+        </nav>
+
+        <a href="register.html" class="join-btn">Join Us <span>↗</span></a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">THE PEOPLE BEHIND THE SUCCESS</span>
+
+            <h1>Meet Our <span>Team</span></h1>
+
+            <p>
+                Great things happen when talented people work together.
+                Meet the passionate students building our university community.
+            </p>
+
+            <a href="#team" class="explore-btn">
+                Explore Our Team <span>↓</span>
+            </a>
+        </div>
+
+        <div class="hero-decoration decoration-one"></div>
+        <div class="hero-decoration decoration-two"></div>
+    </section>
+
+    <!-- Team Section -->
+    <main id="team" class="team-section">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">OUR COMMUNITY</span>
+                <h2>The People Who <span>Lead Us</span></h2>
+                <p>Meet the dedicated members behind our club.</p>
+            </div>
+
+            <div class="team-count">
+                <strong id="memberCount">6</strong>
+                <span>Team Members</span>
+            </div>
+        </div>
+
+        <!-- Search and Filter -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="searchInput"
+                    placeholder="Search by name or position...">
+            </div>
+
+            <select id="roleFilter">
+                <option value="all">All Members</option>
+                <option value="leadership">Leadership</option>
+                <option value="technical">Technical</option>
+                <option value="media">Media</option>
+                <option value="organizing">Organizing</option>
+            </select>
+        </div>
+
+        <!-- Members Cards -->
+        <div class="members-grid" id="membersGrid">
+
+            <article class="member-card" data-role="leadership">
+                <div class="member-avatar avatar-one">AR</div>
+                <span class="role-badge">President</span>
+                <h3>Ahmed Rashad</h3>
+                <p class="position">Club President</p>
+                <p class="description">
+                    Leading the club and building a strong student community.
+                </p>
+                <div class="card-footer">
+                    <span>Leadership Team</span>
+                    <span class="arrow">↗</span>
+                </div>
+            </article>
+
+            <article class="member-card" data-role="leadership">
+                <div class="member-avatar avatar-two">OM</div>
+                <span class="role-badge">Vice President</span>
+                <h3>Omar Mohamed</h3>
+                <p class="position">Vice President</p>
+                <p class="description">
+                    Supporting the club management and coordinating activities.
+                </p>
+                <div class="card-footer">
+                    <span>Leadership Team</span>
+                    <span class="arrow">↗</span>
+                </div>
+            </article>
+
+            <article class="member-card" data-role="technical">
+                <div class="member-avatar avatar-three">AK</div>
+                <span class="role-badge">Technical</span>
+                <h3>Ali Khaled</h3>
+                <p class="position">Technical Leader</p>
+                <p class="description">
+                    Managing technology projects and digital solutions.
+                </p>
+                <div class="card-footer">
+                    <span>Technical Committee</span>
+                    <span class="arrow">↗</span>
+                </div>
+            </article>
+
+            <article class="member-card" data-role="media">
+                <div class="member-avatar avatar-four">SM</div>
+                <span class="role-badge">Media</span>
+                <h3>Sara Mohamed</h3>
+                <p class="position">Media Leader</p>
+                <p class="description">
+                    Creating content and managing the club's media presence.
+                </p>
+                <div class="card-footer">
+                    <span>Media Committee</span>
+                    <span class="arrow">↗</span>
+                </div>
+            </article>
+
+            <article class="member-card" data-role="organizing">
+                <div class="member-avatar avatar-five">YK</div>
+                <span class="role-badge">Organizing</span>
+                <h3>Youssef Karim</h3>
+                <p class="position">Organizing Leader</p>
+                <p class="description">
+                    Planning events and coordinating student activities.
+                </p>
+                <div class="card-footer">
+                    <span>Organizing Committee</span>
+                    <span class="arrow">↗</span>
+                </div>
+            </article>
+
+            <article class="member-card" data-role="technical">
+                <div class="member-avatar avatar-six">MH</div>
+                <span class="role-badge">Technical</span>
+                <h3>Mohamed Hassan</h3>
+                <p class="position">Technical Member</p>
+                <p class="description">
+                    Helping develop and maintain the club's website.
+                </p>
+                <div class="card-footer">
+                    <span>Technical Committee</span>
+                    <span class="arrow">↗</span>
+                </div>
+            </article>
+
+        </div>
+
+        <p class="empty-message" id="emptyMessage" hidden>
+            No members found. Try another search.
+        </p>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h3>University Club</h3>
+        <p>Building connections. Creating opportunities. Inspiring students.</p>
+        <span>© 2026 University Club. All Rights Reserved.</span>
+    </footer>
+
+    <script src="members.js"></script>
+
+</body>
+</html>
